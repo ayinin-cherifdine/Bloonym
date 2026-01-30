@@ -1,6 +1,7 @@
 # Bloonym
 
 Une plateforme confidentielle dédiée à la santé sexuelle des jeunes, offrant des informations fiables, des consultations avec des experts, et une boutique discrète.
+lien demo: https://bloonymapp.netlify.app/
 
 ## À propos
 
