@@ -60,7 +60,7 @@ Bloonym est une application web moderne qui permet aux utilisateurs d'accéder d
 
 1. Cloner le repository
 ```bash
-git clone https://github.com/votre-username/bloonym.git
+git clone https://github.com/ayinin-cherifdine/Bloonym
 cd bloonym
 ```
 
